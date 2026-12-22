@@ -1,0 +1,63 @@
+# ============================================
+# STARMEET — .gitignore
+# ============================================
+
+# ----- Operating System Files -----
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ----- Code Editor / IDE Files -----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# ----- Environment & Secrets -----
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# ----- Dependencies -----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ----- Build Output (if added later) -----
+dist/
+build/
+out/
+.next/
+
+# ----- Logs -----
+logs/
+*.log
+
+# ----- Temporary Files -----
+*.tmp
+*.temp
+.cache/
+
+# ----- Local Assets (if you store images locally) -----
+# Uncomment if you download celebrity images to /assets/celebrities/
+# /assets/celebrities/*.jpg
+# /assets/celebrities/*.png
+# /assets/celebrities/*.webp
+
+# ----- Misc -----
+coverage/
+.nyc_output/
+*.map
